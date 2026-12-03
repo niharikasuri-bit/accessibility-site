@@ -12,15 +12,6 @@
   --radius: 16px;
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --primary: #A5B4FC; --primary-dark: #C7D2FE; --primary-bg: #1E2350; --on-primary: #0B0F33; --heading: #C7D2FE;
-    --hero: #0F1330; --brand-border: #2E3570;
-    --text: #F3F4F6; --text-2: #E5E7EB; --muted: #A1A8B3; --paper: #12152B; --paper-2: #171B36; --page: #0B0F24; --divider: #2A2F52; --input-border: #8B93A7;
-    --error: #FCA5A5; --error-bg: #3B1212; --success: #86EFAC; --success-bg: #0F2A1C; --info: #93C5FD; --info-bg: #10203F;
-    color-scheme: dark;
-  }
-}
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; } /* hidden always wins (.install and others set display) */
@@ -165,10 +156,6 @@ code { font: 14px "JetBrains Mono", ui-monospace, Consolas, monospace; backgroun
 .phil-card:hover .phil-front, .phil-card:focus .phil-front { opacity: 0; transform: scale(.9); }
 .phil-card:hover .phil-back, .phil-card:focus .phil-back { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .phil-front, .phil-back { transition: none; } .phil-card:hover .phil-front, .phil-card:focus .phil-front { transform: none; } }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .tests { background: linear-gradient(135deg, #131838 0%, #141A3D 40%, #10203A 100%); }
-  :root:not([data-theme="light"]) .phil-card { border-color: #2A2F52; }
-}
 .grid .card b { font-family: "DM Sans", sans-serif; color: var(--text); font-size: 17px; }
 
 .download { background: var(--paper-2); border-top: 1px solid var(--divider); }
@@ -180,7 +167,6 @@ code { font: 14px "JetBrains Mono", ui-monospace, Consolas, monospace; backgroun
 .footer { background: var(--primary); color: #fff; padding: 32px 0; }
 .footer p { margin: 0 0 6px; }
 .footer-in p:last-child { opacity: .9; font-size: 14px; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .footer { background: #0B0F33; } }
 
 
 /* What we offer */
@@ -206,10 +192,6 @@ code { font: 14px "JetBrains Mono", ui-monospace, Consolas, monospace; backgroun
 .offer-card .cta-row .btn { min-height: 0; padding: 10px 20px; border: 0; border-radius: 12px; font-size: 14px; font-weight: 600; line-height: 21px; }
 /* View Install Steps: a secondary button the same size as Download, its edge in line with the paragraph */
 .offer-card .cta-row .btn.secondary { border: 1px solid var(--primary); padding: 9px 19px; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .offer-card.cool { --b1: #1A2050; --b2: #222A66; --grid: rgba(199, 210, 254, .08); }
-  :root:not([data-theme="light"]) .offer-card.warm { --b1: #3A2418; --b2: #4A2C1C; --grid: rgba(255, 228, 212, .08); }
-}
 .offer-card h4 { font-family: "DM Sans", sans-serif; font-size: 16px; margin: 8px 0 0; color: var(--text); }
 .offer-card ol { padding-left: 20px; margin: 0; } .offer-card ol li { margin-bottom: 8px; }
 /* The card's buttons sit at the bottom, so both cards' buttons line up */
@@ -253,9 +235,6 @@ code { font: 14px "JetBrains Mono", ui-monospace, Consolas, monospace; backgroun
 
 /* Checklists: lavender, alternating with the white section above */
 .checklists { padding: 56px 0; background: linear-gradient(135deg, #EEF1FF 0%, #F0F4FF 40%, #E8F4FD 100%); }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .checklists { background: linear-gradient(135deg, #131838 0%, #141A3D 40%, #10203A 100%); }
-}
 .lead-sm { color: var(--muted); max-width: 52em; }
 /* One wide card per checklist, stacked in 3 rows: picture | title (with its item-count tag) and description |
    Download PDF on the right, centred */
@@ -285,6 +264,3 @@ code { font: 14px "JetBrains Mono", ui-monospace, Consolas, monospace; backgroun
 .mode-plus { font-size: 15px; font-weight: 600; color: var(--text-2); }
 .mode-plus b { color: var(--acc); font-size: 17px; margin-right: 2px; }
 .mode-card[class*="lvl-"] .mode-points li::before { border-color: var(--acc); }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .mode-badge .mode-icon { color: #0B0F33; }
-  :root:not([data-theme="light"]) }
