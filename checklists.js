@@ -122,18 +122,6 @@ window.CHECKLISTS = {
         ['PDFs and other documents are tagged, with headings, alt text and a reading order; scanned images of text are avoided.', ['ADA', 'GIGW']],
         ['Download links state the file type and size, for example "Annual report (PDF, 2 MB)".', ['GIGW', 'SESMag']],
       ]],
-      ['Required pages (GIGW 3.0)', [
-        ['Website policies are published and linked from the footer: copyright, hyperlinking, privacy, terms and conditions, content archival.', ['GIGW']],
-        ['Contact us (with names or designations), Help, Feedback and a Sitemap are linked from every page.', ['GIGW', 'WCAG 3.2.6']],
-        ['Every page shows a "Last updated" or "Last reviewed" date.', ['GIGW']],
-        ['The site says which ministry or department owns it.', ['GIGW']],
-        ['A Screen Reader Access page lists free screen readers.', ['GIGW']],
-      ]],
-      ['Accessibility statement', [
-        ['An accessibility statement is linked from every page.', ['GIGW', 'ADA']],
-        ['It gives a way to report a barrier and get the information another way, and says who answers and how fast.', ['ADA']],
-        ['Personal data requested on forms says why it is needed and how it is protected.', ['SESMag', 'GIGW']],
-      ]],
     ],
   },
 };
